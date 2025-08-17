@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة التعليم المتطورة - برزنتيشن المشروع</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h3>منصة التعليم المتطورة</h3>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <button class="nav-item active" data-slide="0">الرئيسية</button>
+                <button class="nav-item" data-slide="1">السوق</button>
+                <button class="nav-item" data-slide="2">المنافسة</button>
+                <button class="nav-item" data-slide="3">التقنيات</button>
+                <button class="nav-item" data-slide="4">الميزات</button>
+                <button class="nav-item" data-slide="5">التطوير</button>
+                <button class="nav-item" data-slide="6">التكلفة</button>
+                <button class="nav-item" data-slide="7">الإيرادات</button>
+                <button class="nav-item" data-slide="8">المخاطر</button>
+                <button class="nav-item" data-slide="9">الخلاصة</button>
+            </div>
+            <button class="nav-toggle" id="navToggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Slides Container -->
+    <main class="slides-container">
+        
+        <!-- Slide 1: Welcome -->
+        <section class="slide active" id="slide-0">
+            <div class="slide-content">
+                <div class="hero-section">
+                    <div class="hero-icon">🎓</div>
+                    <h1 class="hero-title">منصة التعليم المتطورة</h1>
+                    <p class="hero-subtitle">منافس قوي لمنصة المفيد في السوق السعودي</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">800K+</span>
+                            <span class="stat-label">طالب مستهدف</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2.5M</span>
+                            <span class="stat-label">حجم السوق (ريال)</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50/50</span>
+                            <span class="stat-label">الشراكة</span>
+                        </div>
+                    </div>
+                    <div class="cta-quote">
+                        "التعليم هو أقوى سلاح يمكن استخدامه لتغيير العالم"
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Market Overview -->
+        <section class="slide" id="slide-1">
+            <div class="slide-content">
+                <h2>نظرة على السوق السعودي</h2>
+                <div class="market-grid">
+                    <div class="market-card">
+                        <h3>حجم السوق</h3>
+                        <div class="big-number">2.5 مليار ريال</div>
+                        <p>حجم سوق التعليم الرقمي السنوي في السعودية</p>
+                    </div>
+                    <div class="market-card">
+                        <h3>الطلاب المستهدفون</h3>
+                        <div class="big-number">800,000 طالب</div>
+                        <p>عدد طلاب المرحلة الثانوية في السعودية</p>
+                    </div>
+                    <div class="market-card">
+                        <h3>معدل النمو</h3>
+                        <div class="big-number">15% سنوياً</div>
+                        <p>نمو سوق التعليم الرقمي المتوقع</p>
+                    </div>
+                    <div class="market-card">
+                        <h3>التحول الرقمي</h3>
+                        <div class="big-number">65%</div>
+                        <p>من الطلاب يستخدمون التعلم الإلكتروني</p>
+                    </div>
+                </div>
+                <div class="market-chart">
+                    <h4>توقعات نمو السوق</h4>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="marketChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Competition Analysis -->
+        <section class="slide" id="slide-2">
+            <div class="slide-content">
+                <h2>تحليل المنافسة</h2>
+                <div class="competition-section">
+                    <div class="competitor-card main-competitor">
+                        <h3>منصة المفيد (المنافس الرئيسي)</h3>
+                        <div class="competitor-details">
+                            <div class="strengths">
+                                <h4>نقاط القوة</h4>
+                                <ul>
+                                    <li>حضور قوي في السوق</li>
+                                    <li>قاعدة مستخدمين كبيرة</li>
+                                    <li>محتوى تعليمي واسع</li>
+                                </ul>
+                            </div>
+                            <div class="weaknesses">
+                                <h4>نقاط الضعف</h4>
+                                <ul>
+                                    <li>واجهة مستخدم قديمة</li>
+                                    <li>تقارير محدودة للآباء</li>
+                                    <li>عدم وجود تفاعل متقدم</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="our-advantages">
+                        <h3>مزايانا التنافسية</h3>
+                        <div class="advantages-grid">
+                            <div class="advantage-item">
+                                <span class="advantage-icon">🚀</span>
+                                <h4>تقنية متقدمة</h4>
+                                <p>أحدث التقنيات والأدوات</p>
+                            </div>
+                            <div class="advantage-item">
+                                <span class="advantage-icon">🎨</span>
+                                <h4>تصميم متفوق</h4>
+                                <p>واجهة مستخدم حديثة وسهلة</p>
+                            </div>
+                            <div class="advantage-item">
+                                <span class="advantage-icon">📊</span>
+                                <h4>تقارير شاملة</h4>
+                                <p>تحليلات متقدمة للطلاب والآباء</p>
+                            </div>
+                            <div class="advantage-item">
+                                <span class="advantage-icon">💰</span>
+                                <h4>أسعار تنافسية</h4>
+                                <p>خطط اشتراك مرنة ومعقولة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Technical Specifications -->
+        <section class="slide" id="slide-3">
+            <div class="slide-content">
+                <h2>المواصفات التقنية</h2>
+                <div class="tech-grid">
+                    <div class="tech-category">
+                        <h3>Backend Development</h3>
+                        <div class="tech-item">
+                            <strong>ASP.NET Core 8 MVC</strong>
+                            <p>أحدث إصدار من إطار العمل .NET</p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>SQL Server 2022</strong>
+                            <p>قاعدة بيانات موثوقة وآمنة</p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>SignalR</strong>
+                            <p>للتحديثات الفورية والتفاعل المباشر</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-category">
+                        <h3>Frontend Development</h3>
+                        <div class="tech-item">
+                            <strong>Bootstrap 5 + jQuery</strong>
+                            <p>واجهة مستخدم متجاوبة وحديثة</p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Video.js + CDN</strong>
+                            <p>تشغيل فيديو متقدم ومتوافق</p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Progressive Web App</strong>
+                            <p>تجربة تطبيق أصلي على الويب</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-category">
+                        <h3>Security & Performance</h3>
+                        <div class="tech-item">
+                            <strong>Identity Framework + JWT</strong>
+                            <p>نظام أمان وتصريح متقدم</p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>Azure CDN</strong>
+                            <p>توصيل سريع للمحتوى</p>
+                        </div>
+                        <div class="tech-item">
+                            <strong>SSL/TLS Encryption</strong>
+                            <p>تشفير كامل لحماية البيانات</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="architecture-diagram">
+                    <h3>هيكل النظام المعماري</h3>
+                    <div class="architecture-visual">
+                        <div class="arch-layer">
+                            <span class="layer-title">طبقة العرض</span>
+                            <span class="layer-content">React.js, Bootstrap, PWA</span>
+                        </div>
+                        <div class="arch-arrow">⬇️</div>
+                        <div class="arch-layer">
+                            <span class="layer-title">طبقة الخدمات</span>
+                            <span class="layer-content">ASP.NET Core Web API</span>
+                        </div>
+                        <div class="arch-arrow">⬇️</div>
+                        <div class="arch-layer">
+                            <span class="layer-title">طبقة البيانات</span>
+                            <span class="layer-content">SQL Server, Redis Cache</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Features -->
+        <section class="slide" id="slide-4">
+            <div class="slide-content">
+                <h2>الميزات والخدمات</h2>
+                <div class="features-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="students">الطلاب</button>
+                        <button class="tab-btn" data-tab="teachers">المعلمين</button>
+                        <button class="tab-btn" data-tab="parents">أولياء الأمور</button>
+                        <button class="tab-btn" data-tab="admins">المديرين</button>
+                    </div>
+                    
+                    <div class="tab-content active" id="students">
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <span class="feature-icon">🎥</span>
+                                <h4>دروس فيديو تفاعلية</h4>
+                                <p>محتوى مرئي عالي الجودة مع إمكانية التفاعل</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">✅</span>
+                                <h4>اختبارات ذكية</h4>
+                                <p>اختبارات تكيفية مع تصحيح فوري</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">📈</span>
+                                <h4>تتبع التقدم</h4>
+                                <p>مراقبة مستمرة للأداء والتحسن</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">📊</span>
+                                <h4>تقارير شخصية</h4>
+                                <p>تحليلات مفصلة لنقاط القوة والضعف</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="teachers">
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <span class="feature-icon">📚</span>
+                                <h4>إدارة المحتوى</h4>
+                                <p>أدوات سهلة لرفع وتنظيم المواد التعليمية</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">📝</span>
+                                <h4>إنشاء الاختبارات</h4>
+                                <p>منشئ اختبارات متقدم مع أنواع أسئلة متعددة</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">👥</span>
+                                <h4>متابعة الطلاب</h4>
+                                <p>رصد تقدم الطلاب وتقديم التوجيه</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">📊</span>
+                                <h4>تحليلات متقدمة</h4>
+                                <p>إحصائيات شاملة عن أداء الصف</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="parents">
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <span class="feature-icon">📱</span>
+                                <h4>تقارير يومية</h4>
+                                <p>متابعة نشاط الطالب اليومي</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">🔔</span>
+                                <h4>إشعارات فورية</h4>
+                                <p>تنبيهات عن الواجبات والاختبارات</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">📈</span>
+                                <h4>متابعة الأداء</h4>
+                                <p>تقارير مفصلة عن التقدم الأكاديمي</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">💬</span>
+                                <h4>تواصل مع المعلمين</h4>
+                                <p>منصة تواصل مباشر مع المعلمين</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="admins">
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <span class="feature-icon">📊</span>
+                                <h4>إحصائيات شاملة</h4>
+                                <p>لوحة تحكم متقدمة لمراقبة النظام</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">👤</span>
+                                <h4>إدارة المستخدمين</h4>
+                                <p>تحكم كامل في حسابات المستخدمين</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">💰</span>
+                                <h4>تقارير مالية</h4>
+                                <p>متابعة الإيرادات والمدفوعات</p>
+                            </div>
+                            <div class="feature-card">
+                                <span class="feature-icon">⚙️</span>
+                                <h4>أدوات التحكم</h4>
+                                <p>إعدادات النظام والصيانة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Development Plan -->
+        <section class="slide" id="slide-5">
+            <div class="slide-content">
+                <h2>خطة التطوير</h2>
+                <div class="timeline">
+                    <div class="timeline-header">
+                        <h3>إجمالي المدة: 24 أسبوع (6 أشهر)</h3>
+                        <p>تطوير تدريجي مع إمكانية التسليم المرحلي</p>
+                    </div>
+                    
+                    <div class="timeline-phases">
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">1</span>
+                                <h4>المرحلة الأولى - الأساسيات</h4>
+                                <span class="phase-duration">6 أسابيع</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>إعداد البيئة والهيكل الأساسي</li>
+                                    <li>نظام المصادقة والتصريح</li>
+                                    <li>تصميم قاعدة البيانات</li>
+                                    <li>الواجهات الأساسية</li>
+                                </ul>
+                                <div class="phase-cost">60,000 ريال</div>
+                            </div>
+                        </div>
+                        
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">2</span>
+                                <h4>المرحلة الثانية - المحتوى</h4>
+                                <span class="phase-duration">8 أسابيع</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>نظام إدارة المحتوى</li>
+                                    <li>تشغيل الفيديو والوسائط</li>
+                                    <li>منشئ الاختبارات</li>
+                                    <li>نظام الواجبات</li>
+                                </ul>
+                                <div class="phase-cost">80,000 ريال</div>
+                            </div>
+                        </div>
+                        
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">3</span>
+                                <h4>المرحلة الثالثة - التفاعل</h4>
+                                <span class="phase-duration">6 أسابيع</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>نظام التقارير والإحصائيات</li>
+                                    <li>الإشعارات والتنبيهات</li>
+                                    <li>منتدى النقاش</li>
+                                    <li>التطبيق المحمول</li>
+                                </ul>
+                                <div class="phase-cost">60,000 ريال</div>
+                            </div>
+                        </div>
+                        
+                        <div class="phase-card">
+                            <div class="phase-header">
+                                <span class="phase-number">4</span>
+                                <h4>المرحلة الرابعة - التحسين</h4>
+                                <span class="phase-duration">4 أسابيع</span>
+                            </div>
+                            <div class="phase-content">
+                                <ul>
+                                    <li>اختبار الأداء والأمان</li>
+                                    <li>تحسين سرعة التحميل</li>
+                                    <li>تدريب المستخدمين</li>
+                                    <li>الإطلاق الرسمي</li>
+                                </ul>
+                                <div class="phase-cost">40,000 ريال</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Detailed Costs -->
+        <section class="slide" id="slide-6">
+            <div class="slide-content">
+                <h2>التكلفة المفصلة للمشروع</h2>
+                <div class="costs-overview">
+                    <div class="total-investment">
+                        <h3>إجمالي الاستثمار المطلوب</h3>
+                        <div class="total-amount">380,000 ريال سعودي</div>
+                        <p>الشراكة 50/50 - نصيب كل شريك: 190,000 ريال</p>
+                    </div>
+                </div>
+                
+                <div class="costs-breakdown">
+                    <div class="cost-category">
+                        <h4>تكاليف التطوير</h4>
+                        <div class="cost-items">
+                            <div class="cost-item">
+                                <span class="cost-label">راتب المطور (8 أشهر × 30,000)</span>
+                                <span class="cost-value">240,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">تصميم الواجهات والتجربة</span>
+                                <span class="cost-value">25,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">اختبار الجودة والأمان</span>
+                                <span class="cost-value">15,000 ريال</span>
+                            </div>
+                        </div>
+                        <div class="category-total">المجموع: 280,000 ريال</div>
+                    </div>
+                    
+                    <div class="cost-category">
+                        <h4>البنية التحتية والاستضافة</h4>
+                        <div class="cost-items">
+                            <div class="cost-item">
+                                <span class="cost-label">استضافة سحابية (السنة الأولى)</span>
+                                <span class="cost-value">24,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">خدمات CDN وتسريع المحتوى</span>
+                                <span class="cost-value">18,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">شهادات الأمان SSL</span>
+                                <span class="cost-value">3,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">النطاق والإيميلات الرسمية</span>
+                                <span class="cost-value">2,000 ريال</span>
+                            </div>
+                        </div>
+                        <div class="category-total">المجموع: 47,000 ريال</div>
+                    </div>
+                    
+                    <div class="cost-category">
+                        <h4>تكاليف إضافية</h4>
+                        <div class="cost-items">
+                            <div class="cost-item">
+                                <span class="cost-label">التأسيس القانوني والتراخيص</span>
+                                <span class="cost-value">10,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">التسويق الأولي</span>
+                                <span class="cost-value">20,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">تراخيص البرمجيات</span>
+                                <span class="cost-value">8,000 ريال</span>
+                            </div>
+                            <div class="cost-item">
+                                <span class="cost-label">احتياطي للطوارئ (5%)</span>
+                                <span class="cost-value">15,000 ريال</span>
+                            </div>
+                        </div>
+                        <div class="category-total">المجموع: 53,000 ريال</div>
+                    </div>
+                </div>
+                
+                <div class="cost-chart">
+                    <h4>توزيع التكاليف</h4>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="costChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Revenue Projections -->
+        <section class="slide" id="slide-7">
+            <div class="slide-content">
+                <h2>توقعات الإيرادات والعائد</h2>
+                
+                <div class="subscription-plans">
+                    <h3>خطط الاشتراك المقترحة</h3>
+                    <div class="plans-grid">
+                        <div class="plan-card">
+                            <h4>الأساسية</h4>
+                            <div class="plan-price">50 ريال/شهر</div>
+                            <ul>
+                                <li>دروس فيديو أساسية</li>
+                                <li>اختبارات محدودة</li>
+                                <li>تقارير أساسية</li>
+                            </ul>
+                        </div>
+                        <div class="plan-card featured">
+                            <h4>المتميزة</h4>
+                            <div class="plan-price">100 ريال/شهر</div>
+                            <ul>
+                                <li>جميع الدروس والاختبارات</li>
+                                <li>تقارير تفصيلية</li>
+                                <li>دعم فني أولوية</li>
+                                <li>محتوى حصري</li>
+                            </ul>
+                        </div>
+                        <div class="plan-card">
+                            <h4>العائلية</h4>
+                            <div class="plan-price">150 ريال/شهر</div>
+                            <ul>
+                                <li>3 طلاب كحد أقصى</li>
+                                <li>جميع ميزات المتميزة</li>
+                                <li>تقارير موحدة للعائلة</li>
+                                <li>خصم 50% على الطالب الثالث</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="revenue-projections">
+                    <h3>توقعات الإيرادات (3 سنوات)</h3>
+                    <div class="projections-grid">
+                        <div class="projection-card">
+                            <h4>السنة الأولى</h4>
+                            <div class="projection-stats">
+                                <div class="stat">
+                                    <span class="stat-value">2,000</span>
+                                    <span class="stat-label">مشترك</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">1.8M</span>
+                                    <span class="stat-label">ريال إيرادات</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="projection-card">
+                            <h4>السنة الثانية</h4>
+                            <div class="projection-stats">
+                                <div class="stat">
+                                    <span class="stat-value">8,000</span>
+                                    <span class="stat-label">مشترك</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">7.2M</span>
+                                    <span class="stat-label">ريال إيرادات</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="projection-card">
+                            <h4>السنة الثالثة</h4>
+                            <div class="projection-stats">
+                                <div class="stat">
+                                    <span class="stat-value">15,000</span>
+                                    <span class="stat-label">مشترك</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">13.5M</span>
+                                    <span class="stat-label">ريال إيرادات</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="revenue-chart">
+                    <h4>نمو الإيرادات المتوقع</h4>
+                    <div class="chart-container" style="position: relative; height: 300px;">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+                
+                <div class="roi-calculation">
+                    <h3>حساب العائد على الاستثمار</h3>
+                    <div class="roi-stats">
+                        <div class="roi-item">
+                            <span class="roi-label">الاستثمار الأولي</span>
+                            <span class="roi-value">380,000 ريال</span>
+                        </div>
+                        <div class="roi-item">
+                            <span class="roi-label">العائد في السنة الثالثة</span>
+                            <span class="roi-value">13.5M ريال</span>
+                        </div>
+                        <div class="roi-item highlight">
+                            <span class="roi-label">نسبة العائد (ROI)</span>
+                            <span class="roi-value">3,450%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Risks and Challenges -->
+        <section class="slide" id="slide-8">
+            <div class="slide-content">
+                <h2>المخاطر والتحديات</h2>
+                
+                <div class="risks-section">
+                    <div class="risk-category">
+                        <h3>المخاطر التقنية</h3>
+                        <div class="risk-items">
+                            <div class="risk-item">
+                                <div class="risk-header">
+                                    <span class="risk-icon">⚠️</span>
+                                    <h4>تحديات الأداء</h4>
+                                    <span class="risk-level medium">متوسط</span>
+                                </div>
+                                <p>التعامل مع أعداد كبيرة من المستخدمين المتزامنين</p>
+                                <div class="mitigation">
+                                    <strong>الحل:</strong> استخدام خوادم سحابية قابلة للتوسع مع CDN
+                                </div>
+                            </div>
+                            
+                            <div class="risk-item">
+                                <div class="risk-header">
+                                    <span class="risk-icon">🔒</span>
+                                    <h4>الأمان والخصوصية</h4>
+                                    <span class="risk-level high">عالي</span>
+                                </div>
+                                <p>حماية بيانات الطلاب والمحتوى التعليمي</p>
+                                <div class="mitigation">
+                                    <strong>الحل:</strong> تشفير متقدم وتحديثات أمنية دورية
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="risk-category">
+                        <h3>مخاطر السوق</h3>
+                        <div class="risk-items">
+                            <div class="risk-item">
+                                <div class="risk-header">
+                                    <span class="risk-icon">🏢</span>
+                                    <h4>المنافسة الشديدة</h4>
+                                    <span class="risk-level high">عالي</span>
+                                </div>
+                                <p>وجود منافسين راسخين مثل المفيد</p>
+                                <div class="mitigation">
+                                    <strong>الحل:</strong> التمييز بالتقنية والخدمة والسعر
+                                </div>
+                            </div>
+                            
+                            <div class="risk-item">
+                                <div class="risk-header">
+                                    <span class="risk-icon">💰</span>
+                                    <h4>تكاليف التسويق</h4>
+                                    <span class="risk-level medium">متوسط</span>
+                                </div>
+                                <p>الحاجة لاستثمار كبير في التسويق للوصول للطلاب</p>
+                                <div class="mitigation">
+                                    <strong>الحل:</strong> التسويق الرقمي المستهدف وبناء الشراكات
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="risk-category">
+                        <h3>المخاطر التشغيلية</h3>
+                        <div class="risk-items">
+                            <div class="risk-item">
+                                <div class="risk-header">
+                                    <span class="risk-icon">👨‍🏫</span>
+                                    <h4>توظيف المعلمين</h4>
+                                    <span class="risk-level medium">متوسط</span>
+                                </div>
+                                <p>صعوبة في العثور على معلمين مؤهلين لإنتاج المحتوى</p>
+                                <div class="mitigation">
+                                    <strong>الحل:</strong> برنامج حوافز جذاب وشراكات مع المعلمين المميزين
+                                </div>
+                            </div>
+                            
+                            <div class="risk-item">
+                                <div class="risk-header">
+                                    <span class="risk-icon">📈</span>
+                                    <h4>التوسع السريع</h4>
+                                    <span class="risk-level low">منخفض</span>
+                                </div>
+                                <p>تحديات إدارة النمو السريع في عدد المستخدمين</p>
+                                <div class="mitigation">
+                                    <strong>الحل:</strong> خطة توسع مدروسة مع فريق دعم مؤهل
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contingency-plan">
+                    <h3>خطة الطوارئ</h3>
+                    <div class="contingency-items">
+                        <div class="contingency-item">
+                            <h4>الاحتياطي المالي</h4>
+                            <p>15,000 ريال (5% من الميزانية) كاحتياطي لمواجهة التحديات غير المتوقعة</p>
+                        </div>
+                        <div class="contingency-item">
+                            <h4>خطة التطوير البديلة</h4>
+                            <p>إمكانية تقليل المتطلبات في المرحلة الأولى للإطلاق المبكر</p>
+                        </div>
+                        <div class="contingency-item">
+                            <h4>استراتيجية الانسحاب</h4>
+                            <p>في حالة عدم تحقيق الأهداف، يمكن بيع المنصة أو الحصول على استثمار إضافي</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Conclusion -->
+        <section class="slide" id="slide-9">
+            <div class="slide-content">
+                <h2>الخلاصة والدعوة للعمل</h2>
+                
+                <div class="conclusion-summary">
+                    <div class="opportunity-highlight">
+                        <h3>فرصة استثمارية ذهبية</h3>
+                        <p>سوق التعليم الرقمي في السعودية ينمو بسرعة 15% سنوياً، وهناك فجوة واضحة في الخدمات المتقدمة التي يمكننا ملؤها</p>
+                    </div>
+                    
+                    <div class="key-points">
+                        <div class="point-item">
+                            <span class="point-icon">🎯</span>
+                            <h4>السوق المستهدف واضح</h4>
+                            <p>800,000 طالب ثانوي في السعودية يحتاجون لحلول تعليمية متطورة</p>
+                        </div>
+                        
+                        <div class="point-item">
+                            <span class="point-icon">💡</span>
+                            <h4>تقنية متفوقة</h4>
+                            <p>استخدام أحدث التقنيات لتقديم تجربة تعليمية لا تُضاهى</p>
+                        </div>
+                        
+                        <div class="point-item">
+                            <span class="point-icon">💰</span>
+                            <h4>عائد استثماري ممتاز</h4>
+                            <p>توقع عائد يزيد عن 3,400% خلال 3 سنوات</p>
+                        </div>
+                        
+                        <div class="point-item">
+                            <span class="point-icon">🤝</span>
+                            <h4>شراكة متوازنة</h4>
+                            <p>50/50 في الملكية والأرباح - شراكة عادلة ومربحة للجميع</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="investment-summary">
+                    <h3>ملخص الاستثمار</h3>
+                    <div class="investment-grid">
+                        <div class="investment-item">
+                            <span class="investment-label">المبلغ الإجمالي</span>
+                            <span class="investment-value">380,000 ريال</span>
+                        </div>
+                        <div class="investment-item">
+                            <span class="investment-label">نصيب كل شريك</span>
+                            <span class="investment-value">190,000 ريال</span>
+                        </div>
+                        <div class="investment-item">
+                            <span class="investment-label">مدة التطوير</span>
+                            <span class="investment-value">6 أشهر</span>
+                        </div>
+                        <div class="investment-item highlight">
+                            <span class="investment-label">العائد المتوقع (السنة 3)</span>
+                            <span class="investment-value">6.75M ريال لكل شريك</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="competitive-advantages-summary">
+                    <h3>مزايانا التنافسية</h3>
+                    <div class="advantages-list">
+                        <div class="advantage">✅ تقنية متقدمة ومرنة</div>
+                        <div class="advantage">✅ واجهة مستخدم متفوقة</div>
+                        <div class="advantage">✅ نظام تقارير شامل</div>
+                        <div class="advantage">✅ دعم فني متميز</div>
+                        <div class="advantage">✅ أسعار تنافسية</div>
+                        <div class="advantage">✅ محتوى تفاعلي مبتكر</div>
+                    </div>
+                </div>
+                
+                <div class="call-to-action">
+                    <h3>دعوة للشراكة</h3>
+                    <div class="cta-content">
+                        <p class="cta-text">
+                            لدينا الخبرة التقنية، والرؤية الواضحة، والخطة المحكمة. 
+                            نحتاج شريك يؤمن بالفرصة ويساعد في التسويق والنمو.
+                        </p>
+                        <div class="cta-benefits">
+                            <div class="cta-benefit">
+                                <h4>ما ستحصل عليه:</h4>
+                                <ul>
+                                    <li>50% من ملكية المنصة</li>
+                                    <li>50% من جميع الأرباح</li>
+                                    <li>منصة تقنية متطورة جاهزة للسوق</li>
+                                    <li>عائد استثماري متميز</li>
+                                </ul>
+                            </div>
+                            <div class="cta-expectation">
+                                <h4>ما نتوقعه منك:</h4>
+                                <ul>
+                                    <li>المشاركة في التمويل (190,000 ريال)</li>
+                                    <li>قيادة استراتيجية التسويق</li>
+                                    <li>الشبكة التجارية والتواصل</li>
+                                    <li>الخبرة في السوق السعودي</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="final-cta">
+                            <h4>هل أنت مستعد لتغيير مستقبل التعليم معنا؟</h4>
+                            <p>لنبدأ رحلة النجاح سوياً في سوق التعليم الرقمي المزدهر</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Navigation Controls -->
+    <div class="slide-controls">
+        <button class="control-btn prev-btn" id="prevBtn">❮ السابق</button>
+        <span class="slide-counter" id="slideCounter">1 من 10</span>
+        <button class="control-btn next-btn" id="nextBtn">التالي ❯</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

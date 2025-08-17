@@ -1,0 +1,122 @@
+{
+  "project_structure": {
+    "ElMofeed.Web (الطبقة الرئيسية)": {
+      "Controllers": [
+        "HomeController.cs - الصفحة الرئيسية",
+        "AccountController.cs - تسجيل الدخول والخروج",
+        "CoursesController.cs - إدارة المقررات",
+        "LessonsController.cs - إدارة الدروس",
+        "QuizController.cs - إدارة الاختبارات",
+        "StudentController.cs - لوحة تحكم الطالب",
+        "TeacherController.cs - لوحة تحكم المعلم",
+        "ParentController.cs - لوحة تحكم ولي الأمر",
+        "AdminController.cs - لوحة تحكم المدير"
+      ],
+      "Views": [
+        "Home/ - صفحات الموقع الرئيسية",
+        "Account/ - صفحات تسجيل الدخول",
+        "Courses/ - صفحات المقررات",
+        "Lessons/ - صفحات الدروس",
+        "Student/ - صفحات الطالب",
+        "Teacher/ - صفحات المعلم",
+        "Parent/ - صفحات ولي الأمر",
+        "Admin/ - صفحات المدير",
+        "Shared/ - القوالب المشتركة"
+      ],
+      "Models": [
+        "ViewModels/ - نماذج العرض",
+        "DTOs/ - كائنات نقل البيانات"
+      ],
+      "wwwroot": [
+        "css/ - ملفات التنسيق",
+        "js/ - ملفات JavaScript",
+        "images/ - الصور",
+        "lib/ - مكتبات العميل"
+      ]
+    },
+    "ElMofeed.Core (طبقة المنطق الأساسي)": {
+      "Entities": [
+        "User.cs - كيان المستخدم",
+        "Course.cs - كيان المقرر",
+        "Lesson.cs - كيان الدرس",
+        "Quiz.cs - كيان الاختبار",
+        "Question.cs - كيان السؤال",
+        "Answer.cs - كيان الإجابة",
+        "StudentEnrollment.cs - تسجيل الطالب",
+        "StudentProgress.cs - تقدم الطالب",
+        "QuizResult.cs - نتيجة الاختبار",
+        "Notification.cs - الإشعارات"
+      ],
+      "Interfaces": [
+        "IUserRepository.cs",
+        "ICourseRepository.cs",
+        "ILessonRepository.cs",
+        "IQuizRepository.cs",
+        "INotificationService.cs",
+        "IEmailService.cs",
+        "IVideoService.cs"
+      ],
+      "Services": [
+        "UserService.cs - خدمات المستخدمين",
+        "CourseService.cs - خدمات المقررات",
+        "QuizService.cs - خدمات الاختبارات",
+        "ProgressService.cs - خدمات التقدم",
+        "NotificationService.cs - خدمات الإشعارات",
+        "EmailService.cs - خدمات البريد الإلكتروني"
+      ]
+    },
+    "ElMofeed.Infrastructure (طبقة البنية التحتية)": {
+      "Data": [
+        "ApplicationDbContext.cs - سياق قاعدة البيانات",
+        "Configurations/ - إعدادات الكيانات",
+        "Migrations/ - ملفات الهجرة"
+      ],
+      "Repositories": [
+        "BaseRepository.cs - المستودع الأساسي",
+        "UserRepository.cs",
+        "CourseRepository.cs",
+        "LessonRepository.cs",
+        "QuizRepository.cs"
+      ],
+      "Services": [
+        "EmailService.cs - خدمة البريد الإلكتروني",
+        "FileService.cs - خدمة الملفات",
+        "VideoStreamingService.cs - خدمة بث الفيديو"
+      ]
+    }
+  },
+  "required_components": {
+    "Frontend Technologies": [
+      "Bootstrap 5 - للتصميم المتجاوب",
+      "jQuery - للتفاعل مع العناصر",
+      "Chart.js - للرسوم البيانية والتقارير",
+      "Video.js - لمشغل الفيديو",
+      "SignalR - للتحديثات المباشرة",
+      "DataTables - لعرض البيانات في جداول",
+      "SweetAlert2 - للتنبيهات الجميلة",
+      "Toastr - للإشعارات"
+    ],
+    "Backend Technologies": [
+      "ASP.NET Core 8 MVC",
+      "Entity Framework Core 8",
+      "SQL Server 2022",
+      "Identity Framework - للمصادقة",
+      "AutoMapper - لتحويل الكائنات",
+      "FluentValidation - للتحقق من البيانات",
+      "Serilog - للسجلات",
+      "Hangfire - للمهام المجدولة"
+    ],
+    "Key Features to Implement": [
+      "نظام المصادقة والترخيص متعدد الأدوار",
+      "بث الفيديو مع تتبع التقدم",
+      "نظام الاختبارات التفاعلي",
+      "لوحات تحكم مخصصة لكل دور",
+      "تقارير التقدم والأداء",
+      "نظام الإشعارات المباشرة",
+      "نظام الدفع والاشتراكات",
+      "تتبع مشاهدة الفيديو",
+      "تحميل وإدارة الملفات",
+      "نظام التقييمات والمراجعات"
+    ]
+  }
+}

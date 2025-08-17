@@ -1,0 +1,87 @@
+﻿Table Name,Field Name,Description
+Users Table (المستخدمون),Id,Primary Key (GUID or INT)
+Users Table (المستخدمون),Username,VARCHAR(50) - اسم المستخدم
+Users Table (المستخدمون),Email,VARCHAR(100) - البريد الإلكتروني
+Users Table (المستخدمون),PasswordHash,VARCHAR(MAX) - كلمة المرور مشفرة
+Users Table (المستخدمون),FirstName,VARCHAR(50) - الاسم الأول
+Users Table (المستخدمون),LastName,VARCHAR(50) - الاسم الأخير
+Users Table (المستخدمون),PhoneNumber,VARCHAR(20) - رقم الهاتف
+Users Table (المستخدمون),Role,"ENUM - (Student, Teacher, Parent, Admin)"
+Users Table (المستخدمون),IsActive,BIT - نشط أم لا
+Users Table (المستخدمون),CreatedDate,DATETIME - تاريخ الإنشاء
+Users Table (المستخدمون),LastLoginDate,DATETIME - آخر تسجيل دخول
+Courses Table (المقررات),Id,Primary Key (GUID or INT)
+Courses Table (المقررات),Title,VARCHAR(200) - عنوان المقرر
+Courses Table (المقررات),Description,TEXT - وصف المقرر
+Courses Table (المقررات),Subject,VARCHAR(100) - المادة (فيزياء، كيمياء، إلخ)
+Courses Table (المقررات),Level,VARCHAR(50) - المستوى (تحصيلي، قدرات)
+Courses Table (المقررات),TeacherId,Foreign Key - معرف المعلم
+Courses Table (المقررات),ThumbnailUrl,VARCHAR(500) - صورة الغلاف
+Courses Table (المقررات),Price,"DECIMAL(10,2) - السعر"
+Courses Table (المقررات),IsActive,BIT - متاح أم لا
+Courses Table (المقررات),CreatedDate,DATETIME - تاريخ الإنشاء
+Courses Table (المقررات),UpdatedDate,DATETIME - تاريخ التحديث
+Lessons Table (الدروس),Id,Primary Key (GUID or INT)
+Lessons Table (الدروس),CourseId,Foreign Key - معرف المقرر
+Lessons Table (الدروس),Title,VARCHAR(200) - عنوان الدرس
+Lessons Table (الدروس),Description,TEXT - وصف الدرس
+Lessons Table (الدروس),VideoUrl,VARCHAR(500) - رابط الفيديو
+Lessons Table (الدروس),VideoDuration,INT - مدة الفيديو بالثواني
+Lessons Table (الدروس),OrderIndex,INT - ترتيب الدرس
+Lessons Table (الدروس),IsActive,BIT - متاح أم لا
+Lessons Table (الدروس),CreatedDate,DATETIME - تاريخ الإنشاء
+Quizzes Table (الاختبارات),Id,Primary Key (GUID or INT)
+Quizzes Table (الاختبارات),CourseId,Foreign Key - معرف المقرر
+Quizzes Table (الاختبارات),LessonId,Foreign Key - معرف الدرس (اختياري)
+Quizzes Table (الاختبارات),Title,VARCHAR(200) - عنوان الاختبار
+Quizzes Table (الاختبارات),Description,TEXT - وصف الاختبار
+Quizzes Table (الاختبارات),TimeLimit,INT - الوقت المسموح بالدقائق
+Quizzes Table (الاختبارات),PassingScore,"DECIMAL(5,2) - درجة النجاح"
+Quizzes Table (الاختبارات),IsActive,BIT - متاح أم لا
+Quizzes Table (الاختبارات),CreatedDate,DATETIME - تاريخ الإنشاء
+Questions Table (الأسئلة),Id,Primary Key (GUID or INT)
+Questions Table (الأسئلة),QuizId,Foreign Key - معرف الاختبار
+Questions Table (الأسئلة),QuestionText,TEXT - نص السؤال
+Questions Table (الأسئلة),QuestionType,"ENUM - (MultipleChoice, TrueFalse, Essay)"
+Questions Table (الأسئلة),Points,INT - النقاط المخصصة للسؤال
+Questions Table (الأسئلة),OrderIndex,INT - ترتيب السؤال
+Questions Table (الأسئلة),IsActive,BIT - متاح أم لا
+Answers Table (الإجابات),Id,Primary Key (GUID or INT)
+Answers Table (الإجابات),QuestionId,Foreign Key - معرف السؤال
+Answers Table (الإجابات),AnswerText,TEXT - نص الإجابة
+Answers Table (الإجابات),IsCorrect,BIT - الإجابة صحيحة أم لا
+Answers Table (الإجابات),OrderIndex,INT - ترتيب الإجابة
+StudentEnrollments Table (تسجيل الطلاب),Id,Primary Key (GUID or INT)
+StudentEnrollments Table (تسجيل الطلاب),StudentId,Foreign Key - معرف الطالب
+StudentEnrollments Table (تسجيل الطلاب),CourseId,Foreign Key - معرف المقرر
+StudentEnrollments Table (تسجيل الطلاب),EnrollmentDate,DATETIME - تاريخ التسجيل
+StudentEnrollments Table (تسجيل الطلاب),Progress,"DECIMAL(5,2) - نسبة التقدم"
+StudentEnrollments Table (تسجيل الطلاب),LastAccessDate,DATETIME - آخر دخول
+StudentEnrollments Table (تسجيل الطلاب),IsCompleted,BIT - مكتمل أم لا
+StudentProgress Table (تقدم الطلاب),Id,Primary Key (GUID or INT)
+StudentProgress Table (تقدم الطلاب),StudentId,Foreign Key - معرف الطالب
+StudentProgress Table (تقدم الطلاب),LessonId,Foreign Key - معرف الدرس
+StudentProgress Table (تقدم الطلاب),WatchDuration,INT - مدة المشاهدة بالثواني
+StudentProgress Table (تقدم الطلاب),IsCompleted,BIT - مكتمل أم لا
+StudentProgress Table (تقدم الطلاب),CompletedDate,DATETIME - تاريخ الإكمال
+StudentProgress Table (تقدم الطلاب),LastAccessDate,DATETIME - آخر دخول
+QuizResults Table (نتائج الاختبارات),Id,Primary Key (GUID or INT)
+QuizResults Table (نتائج الاختبارات),StudentId,Foreign Key - معرف الطالب
+QuizResults Table (نتائج الاختبارات),QuizId,Foreign Key - معرف الاختبار
+QuizResults Table (نتائج الاختبارات),Score,"DECIMAL(5,2) - الدرجة المحصلة"
+QuizResults Table (نتائج الاختبارات),MaxScore,"DECIMAL(5,2) - الدرجة الكاملة"
+QuizResults Table (نتائج الاختبارات),StartTime,DATETIME - وقت البدء
+QuizResults Table (نتائج الاختبارات),EndTime,DATETIME - وقت الانتهاء
+QuizResults Table (نتائج الاختبارات),IsPassed,BIT - نجح أم لا
+ParentStudentRelations Table (علاقة أولياء الأمور),Id,Primary Key (GUID or INT)
+ParentStudentRelations Table (علاقة أولياء الأمور),ParentId,Foreign Key - معرف ولي الأمر
+ParentStudentRelations Table (علاقة أولياء الأمور),StudentId,Foreign Key - معرف الطالب
+ParentStudentRelations Table (علاقة أولياء الأمور),RelationType,VARCHAR(50) - نوع العلاقة
+ParentStudentRelations Table (علاقة أولياء الأمور),CreatedDate,DATETIME - تاريخ الإنشاء
+Notifications Table (الإشعارات),Id,Primary Key (GUID or INT)
+Notifications Table (الإشعارات),UserId,Foreign Key - معرف المستخدم
+Notifications Table (الإشعارات),Title,VARCHAR(200) - عنوان الإشعار
+Notifications Table (الإشعارات),Message,TEXT - محتوى الإشعار
+Notifications Table (الإشعارات),Type,"ENUM - (Assignment, Grade, Progress, System)"
+Notifications Table (الإشعارات),IsRead,BIT - مقروء أم لا
+Notifications Table (الإشعارات),CreatedDate,DATETIME - تاريخ الإنشاء
